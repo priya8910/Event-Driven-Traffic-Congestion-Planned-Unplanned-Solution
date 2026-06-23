@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# CatBoost
+catboost_info/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large model artifacts
+models/*.pkl
+
+# Temporary files
+*.log
+
+# Datasets
+data/raw/
+data/processed/
+
+# Large generated files
+outputs/final_engineered_dataset_with_reporting_scores.csv

@@ -1,0 +1,6 @@
+category,details
+removed_leakage_columns,
+dropped_constant_columns,"map_file, meta_data"
+duplicate_rows_removed,0
+dropped_target_rows,2
+final_training_features,"latitude, longitude, endlatitude, endlongitude, age_of_truck, hour, weekday, month, quarter, is_weekend, rush_hour, hour_sin, hour_cos, weekday_sin, weekday_cos, month_sin, month_cos, event_cause_encoded, zone_encoded, junction_encoded"
